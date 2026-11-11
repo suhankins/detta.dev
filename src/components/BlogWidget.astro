@@ -1,0 +1,87 @@
+---
+const posts = Object.values(import.meta.glob('../pages/blog/*.md', { eager: true }))
+    .filter((post: any) => !!post.frontmatter.released)
+    .sort(
+        (a: any, b: any) =>
+            new Date(b.frontmatter.pubDate).getTime() -
+            new Date(a.frontmatter.pubDate).getTime()
+    ).slice(0, 3);
+---
+
+<section>
+    <h2>My blog posts <span class="no-word-break">o((&gt;ω&lt; ))o</span></h2>
+    <ul>
+        {
+            posts.map((post: any) => (
+                <li>
+                    <p>
+                        <time datetime={post.frontmatter.pubDate}>
+                            {new Date(
+                                post.frontmatter.pubDate
+                            ).toLocaleDateString('uk')}
+                        </time>
+                        <a href={post.url} class="blog-title">
+                            {post.frontmatter.title}
+                        </a>
+                    </p>
+                    <p>
+                        <em>{post.frontmatter.description}</em>
+                    </p>
+                </li>
+            ))
+        }
+    </ul>
+    <div>
+        <a href="/blog">More here!</a>
+    </div>
+</section>
+
+<style>
+    h2 {
+        color: var(--text-color);
+        font-weight: bolder;
+        font-size: 2rem;
+        margin: 0;
+        text-shadow: none;
+        padding-top: 0.5em;
+    }
+    div {
+        text-align: left;
+    }
+    .blog-title {
+        font-size: 1.2em;
+    }
+    ul {
+        text-align: left;
+        margin-left: 0;
+        padding-left: 0;
+        list-style: none;
+        margin: 0;
+    }
+    li {
+        padding-bottom: 1em;
+        padding-top: 1em;
+    }
+    li:not(:last-of-type) {
+        border-bottom: var(--footnote-color);
+        border-bottom-style: solid;
+        border-bottom-width: 1px;
+    }
+    time {
+        display: block;
+    }
+    p {
+        margin-bottom: 0.5em;
+        margin-top: 0;
+    }
+    section {
+        padding-left: 2ch;
+        padding-right: 2ch;
+        padding-bottom: 1rem;
+        margin-bottom: 1rem;
+        background-color: var(--background-2);
+        border-radius: 10px;
+        position: relative;
+        box-shadow: var(--project-card-shadow);
+    }
+</style>
