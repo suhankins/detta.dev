@@ -31,13 +31,15 @@ Make sure your host sends `Access-Control-Allow-Origin: *` header, or else Steam
 
 My game [Murazu 2](https://store.steampowered.com/app/4543000/Murazu_2/) doesn't look very impressive in screenshots, but looks a lot better in motion. The problem is that when writing Steam announcements, there are only options to include images or YouTube videos.
 
-YouTube videos are out of the question in my case, because a whole YouTube video for a 5 second clip of a new feature is overkill. Images would be a good solution, especially with animated WebP having surprisingly good quality and acceptable file size, but Steam announcements don't support animated WebP or even animated PNG! The only animated images supported by Steam's announcement editor are GIFs which have absolutely dreadful quality and bad file size. Almost like that format is close to 40 years old.
+YouTube videos are out of the question in my case, because a whole YouTube video for a 5 second clip of a new feature is overkill. Images would be a good solution, especially with animated WebP having surprisingly good quality and more or less acceptable file size, but Steam announcements don't support animated WebP or even animated PNG! The only animated images supported by Steam's announcement editor are GIFs which have absolutely dreadful quality and bad file size. Almost like that format is close to 40 years old.
 
 | Format | Preview | Size |
 | --- | --- | --- |
-| Original MP4 | <video loop autoplay muted src="/blog/video-in-steam/oil_demo.mp4">Your browser doesn't support videos. Surprising.</video> | 1.00 MB |
-| WebP | ![](/blog/video-in-steam/oil_demo.webp) | 5.52 MB |
-| GIF | ![](/blog/video-in-steam/oil_demo.gif) | 8.04 MB |
+| Original MP4 | <video loop autoplay playsinline muted src="/blog/video-in-steam/oil_demo.mp4">Your browser doesn't support videos. Surprising.</video> | 1.00 MB |
+| WebP | <video loop autoplay playsinline muted src="/blog/video-in-steam/oil_demo.webp.mp4">Your browser doesn't support videos. Surprising.</video> | 5.52 MB |
+| GIF | <video loop autoplay playsinline muted src="/blog/video-in-steam/oil_demo.gif.mp4">Your browser doesn't support videos. Surprising.</video> | 8.04 MB |
+
+*These previews above have all been converted to MP4. It's been done because loading 14 MB of images for a small demonstration is rude. Here are original [GIF](/blog/video-in-steam/oil_demo.gif) and [WebP](/blog/video-in-steam/oil_demo.webp) files if you really want to make sure the GIF's size and quality is that bad.*
 
 # There's gotta be a better way
 
