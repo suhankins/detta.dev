@@ -20,10 +20,11 @@ It accepts following params:
 | --- | --- | --- |
 | `webm` | Link to WEBM video | `[video webm="https://murazu.detta.dev/steam_posts/october-2026/secret.webm"][/video]` |
 | `mp4` | Link to MP4 video | `[video mp4="https://murazu.detta.dev/steam_posts/october-2026/secret.mp4"][/video]` |
-| `controls` | Hides/shows video controls, like scrollbar and pause button | `[video controls="false"]https://murazu.detta.dev/steam_posts/october-2026/secret.mp4[/video]` |
-| `autoplay` | Tries to play video the moment it loads. `true` by default | `[video autoplay="false"]https://murazu.detta.dev/steam_posts/october-2026/secret.mp4[/video]` |
-| `loop` | Makes the video loop. `true` by default | `[video loop="false"]https://murazu.detta.dev/steam_posts/october-2026/secret.mp4[/video]` |
 | `poster` | Link to video preview image that appears while video is still loading | `[video poster="https://murazu.detta.dev/steam_posts/october-2026/secret.webp"]https://murazu.detta.dev/steam_posts/october-2026/secret.mp4[/video]` |
+| `controls` | Should the video controls be shown, like timeline and pause button. `true` by default. | `[video controls="false"]https://murazu.detta.dev/steam_posts/october-2026/secret.mp4[/video]` |
+| `autoplay` | Tries to play video the moment it loads. `true` by default | `[video autoplay="false"]https://murazu.detta.dev/steam_posts/october-2026/secret.mp4[/video]` |
+| `muted` | Should the video be muted. `true` by default. **Must be `true` for `autoplay` to work.** | `[video muted="false" autoplay="false"]https://murazu.detta.dev/steam_posts/october-2026/secret.mp4[/video]` |
+| `loop` | Makes the video loop. `true` by default | `[video loop="false"]https://murazu.detta.dev/steam_posts/october-2026/secret.mp4[/video]` |
 
 Make sure your host sends `Access-Control-Allow-Origin: *` header, or else Steam will show a CORS error.
 
