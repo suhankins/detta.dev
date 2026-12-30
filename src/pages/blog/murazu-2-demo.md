@@ -6,7 +6,7 @@ description: Short history of Murazu 2 development - from start to the first pub
 tags:
     - Game Development
     - Godot
-released: true
+released: false
 ---
 
 # Contents

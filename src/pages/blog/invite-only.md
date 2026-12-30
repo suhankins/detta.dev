@@ -6,7 +6,7 @@ description: 'A very serious game for a very serious game jam'
 tags:
     - Game Development
     - Godot
-released: true
+released: false
 ---
 
 # Contents
